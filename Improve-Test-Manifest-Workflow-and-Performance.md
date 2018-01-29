@@ -22,4 +22,4 @@ In order to improve this situation, we would like to stop checking the manifest 
 
 * Download the web-platform-tests from [GitHub](https://github.com/w3c/web-platform-tests) and ensure that you can run the tests.
 * Read enough web-platform-tests [manifest generation](https://github.com/w3c/web-platform-tests/tree/master/tools/manifest) code to understand how the entries in the `MANIFEST.json` file are derived from the test files.
-* Download the gecko source and ensure that you are able to make an (artifact build)[https://developer.mozilla.org/en-US/docs/Mozilla/Developer_guide/Build_Instructions/Artifact_builds]
+* Download the gecko source and ensure that you are able to make an [artifact build](https://developer.mozilla.org/en-US/docs/Mozilla/Developer_guide/Build_Instructions/Artifact_builds)
