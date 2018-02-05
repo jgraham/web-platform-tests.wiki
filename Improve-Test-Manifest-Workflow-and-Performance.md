@@ -13,8 +13,8 @@ In order to improve this situation, we would like to stop checking the manifest 
 * Ensure that the downloaded artifact can be used for the test runs rather than the committed one. This will likely involve refactoring some of the wptrunner code to account for the fact that the downloaded manifest will no longer be in the same place as the test expectation data.
 * Update tooling like `mach wpt-manifest-update` to work with the downloaded manifest rather than the in-tree one. ([mach](https://developer.mozilla.org/en-US/docs/Mozilla/Developer_guide/mach) is a command dispatcher available in mozilla-central)
 * Once the above is working, and assuming it doesn't represent a serious performance loss, remove the committed MANIFEST.json from the tree.
-* Profile the manifest generation to determine where the possible performance wins are.
-* Experiment with ways of improving the manifest generation performance, for example by using multiprocess to read multiple input files in parallel or by replacing the HTML parsing or filesystem operations with better-optimised Rust code.
+* Profile the manifest generation to determine where the possible performance wins are. Note that some issues may be platform-specific (e.g. Windows has quite different performance characteristics to Linux/macOS) and profiling the CPython interpreter itself may be needed to fully understand the IO performance.
+* Experiment with ways of improving the manifest generation performance, for example by using multiprocess to read multiple input files in parallel, by replacing the HTML parsing or filesystem operations with better-optimised Rust code, or by optimising the IO and filesystem access patterns.
 
 ## Suggestions for preparation
 
